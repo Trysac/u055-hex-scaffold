@@ -1,7 +1,6 @@
 # hex-scaffold
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-hex-scaffold)](https://pypi.org/project/trysac-hex-scaffold/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-hex-scaffold)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u055-hex-scaffold/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u055-hex-scaffold/actions/workflows/ci.yml)
 
 CLI and library that generates a hexagonal Python module (domain, port, application service, in-memory adapter, tests) as byte-stable, importable Python, using only the standard library.
@@ -12,10 +11,12 @@ Teams adopting hexagonal architecture copy an old module and rename it by hand, 
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-hex-scaffold
+pip install "git+https://github.com/Trysac/u055-hex-scaffold"
 # or
-uv add trysac-hex-scaffold
+uv add "git+https://github.com/Trysac/u055-hex-scaffold"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
