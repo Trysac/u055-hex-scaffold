@@ -19,7 +19,7 @@ Not defended:
 - **Permissions and ownership**: files are created with default modes; the library does not check write permission beyond what the OS reports.
 - **Supply chain of the generated code**: generated code is not executed by the library; its tests are the user's responsibility.
 
-Development hygiene: `gitleaks` runs in the local gates and in CI; `.env` files are git-ignored; Dependabot runs weekly; CI actions are pinned to major versions with minimal permissions.
+Development hygiene: `gitleaks` runs in the local gates and in CI; `.env` files are git-ignored; CI actions are pinned to major versions with minimal permissions.
 
 Releases are published to PyPI with trusted publishing (OIDC) when available, never with a long-lived token stored in the repository.
 
